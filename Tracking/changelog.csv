@@ -1,0 +1,2 @@
+date,step,file_changed,change_type,description,status
+2026-01-01,task1,example/file.py,feature,Example changelog entry — replace this row,done

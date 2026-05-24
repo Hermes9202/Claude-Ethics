@@ -1,0 +1,10 @@
+# Never commit credentials
+Reference/Logins/*
+!Reference/Logins/IMPORTANT.md
+
+# Never commit personal data exports
+Reference/Data Exports/*
+
+# OS files
+.DS_Store
+Thumbs.db
